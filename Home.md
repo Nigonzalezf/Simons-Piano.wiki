@@ -17,7 +17,7 @@ Los objetivos del dispositivo son estimulación del desarrollo cognitivo, mejora
 ## Póster
 Este proyecto fue presentado en el encuentro Ingenia Futuro de la Universidad Nacional de Colombia, con el siguiente poster:
 
-##Banner
+## Banner
 
-##Video
+## Video
 
