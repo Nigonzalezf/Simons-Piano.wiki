@@ -1,1 +1,1 @@
-Welcome to the Piano-Simon-Dice wiki!
+Welcome to the Simon's Piano wiki!
